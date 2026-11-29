@@ -8,22 +8,103 @@
     <link rel="shortcut icon" href="favicon.ico">
     <script defer src="js/script.js"></script>
 </head>
-    <header>
-        <h1 class="neon-text">Wargreymon.wait</h1>
-        <img src="img/War-Greymon-New-Century2.png">
-        <img id="jesus" src="img/dancingjesus.gif">
-        <p class="description">If it exists, it's probably not assembled yet.</p>
-    </header>
+
 <body>
-    <div id="message"></div>
-    <a style="font-size:small;" href="https://www.youtube.com/watch?v=0Ug_c27ibZs">Terms of Service</a>
+    <div class="main-layout">
+        <!-- Columna Central (Contenido principal) -->
+        <main class="center-column">
+            <header class="hero-section">
+                <h1 class="neon-text">Wargreymon.wait</h1>
+                <img class="wargreymon-img" src="img/War-Greymon-New-Century2.png" alt="WarGreymon">
+                <!-- Mantengo tu imagen oculta o donde la uses en tu JS -->
+                <img id="jesus" src="img/dancingjesus.gif" style="display: none;">
+                <p class="description">If it exists, it's probably not assembled yet.</p>
+            </header>
+
+            <div id="message" class="counter-box"></div>
+
+            <a class="tos-link" href="https://www.youtube.com/watch?v=0Ug_c27ibZs">Terms of Service</a>
+        </main>
     
-    <div id="anniversaryModal" class="modal">
+      <!-- Barra Lateral Derecha (Estilo Steam) -->
+        <aside class="steam-sidebar">
+            <!-- Tarjeta superior: Years of Service -->
+            <div class="steam-card service-card">
+                <img src="img/badge-17.png" alt="17 Years" class="badge-icon">
+                <div class="service-info">
+                    <span class="service-title">Years of Service</span>
+                    <span class="service-xp">850 XP</span>
+                </div>
+            </div>
+
+            <!-- Panel principal de perfil -->
+            <div class="steam-card profile-panel">
+                <h2 class="status-offline">Currently Offline</h2>
+
+                <div class="steam-section">
+                    <h3>Profile Awards <span class="count">1</span></h3>
+                    <div class="icons-row">
+                        <img src="img/award-dino.png" alt="Award">
+                    </div>
+                </div>
+
+                <div class="steam-section">
+                    <h3>Badges <span class="count">13</span></h3>
+                    <div class="icons-row">
+                        <img src="img/badge-gold.png" alt="Badge 1">
+                        <img src="img/badge-500.png" alt="Badge 2">
+                        <img src="img/badge-17.png" alt="Badge 3">
+                        <img src="img/badge-2025.png" alt="Badge 4">
+                    </div>
+                </div>
+
+                <ul class="steam-stats-list">
+                    <li>Games <span class="count">634</span></li>
+                    <li>Inventory</li>
+                    <li>Screenshots <span class="count">1</span></li>
+                    <li>Reviews <span class="count">1</span></li>
+                </ul>
+
+                <div class="steam-section groups-section">
+                    <h3>Groups <span class="count">1</span></h3>
+                    <div class="group-item">
+                        <img src="img/group-avatar.png" alt="Press Stars" class="group-avatar">
+                        <div class="group-info">
+                            <span class="group-name">Press Stars</span>
+                            <span class="group-members">172 Members</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Tu Modal original -->
+    <div id="anniversaryModal" class="modal" style="display: none;">
         <div class="modal-content">
-            <span class="close">&times;</span>
+            <span class="close">×</span>
             <img src="img/cake.gif">
             <h2>Happy Procastiversary!!!</h2>
         </div>
     </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wargreymon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="favicon.ico">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+
+    
+
+      
+
 </body>
 </html>
