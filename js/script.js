@@ -2,7 +2,10 @@
 document.addEventListener('DOMContentLoaded', () => {
     let message = document.getElementById('message');
     const days = calculateDaysFromDate("2024-12-02");
+    const years = Math.trunc(days/365);
     message.innerHTML = getHtmlBasedOnNumber(days); 
+    document.getElementById("service-badge-img").alt = `${years} Years of Service`;
+    document.getElementById("service-badge-img").src = `https://community.fastly.steamstatic.com/public/images/badges/02_years/steamyears${years}_80.png`
 });
 
 
@@ -46,3 +49,6 @@ window.onclick = function(event) {
         modal.style.display = "none";
     }
 }
+
+
+
