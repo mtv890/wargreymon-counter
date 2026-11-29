@@ -139,7 +139,7 @@ img.character {
 #message {
     margin: 0 auto;
     padding: 20px;
-    max-width: 1200px;
+    width: 1200px;
 }
 
 #jesus{
